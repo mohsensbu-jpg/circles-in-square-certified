@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Equal circles in a square, n=1025-10000
+authors:
+  - family-names: Karimi
+    given-names: Mohsen
+    orcid: https://orcid.org/0009-0004-1055-8267
+doi: 10.5281/zenodo.24519050
+license: CC-BY-4.0
